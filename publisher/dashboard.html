@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Publisher Dashboard - College Journal Portal</title>
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+  <!-- TOP NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="navbar-left">
+        <img src="../assets/logo.png" alt="College Logo" height="50">
+        <h2>College Journal</h2>
+      </div>
+      <div class="navbar-right">
+         <span id="userInfo" style="color:white; margin-right:15px;"></span>
+        <a href="../index.html">Home</a>
+        <a href="#" id="logoutBtn">Logout</a>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- DASHBOARD CONTENT -->
+  <div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h3>Publisher Menu</h3>
+      <ul>
+        <li><a href="#">Create Journal</a></li>
+        <li><a href="#">My Journals</a></li>
+        <li><a href="#">Sent for Review</a></li>
+      </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+      <h2>Welcome, Publisher!</h2>
+      <p>Manage, create, and send journals for review efficiently.</p>
+
+      <!-- CREATE JOURNAL BUTTON -->
+      <div class="action-bar">
+        <button class="primary-btn">Create New Journal</button>
+      </div>
+
+      <!-- JOURNAL TABLE -->
+      <table class="journal-table">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Date Created</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </main>
+
+  </div>
+
+  <script src="../js/publisher.js"></script>
+  <script src="../js/authGuard.js"></script>
+<script src="../js/logout.js"></script>
+<script src="publisher.js"></script>
+
+<!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-container">
+
+      <!-- CONTACT -->
+      <div class="footer-column">
+        <h4>Contact</h4>
+        <p>MEASI Institute of Information Technology</p>
+        <p>No. 87, Peters Road, Royapettah</p>
+        <p>Chennai – 600014</p>
+        <p>Phone: 044-28350684</p>
+        <p>Email: measiit@gmail.com</p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 College Journal Portal | Academic Project
+    </div>
+  </footer>
+
+</body>
+</html>

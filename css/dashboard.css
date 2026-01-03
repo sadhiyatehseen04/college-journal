@@ -1,0 +1,68 @@
+/* ================= DASHBOARD LAYOUT ================= */
+.dashboard-container {
+  display: flex;
+  min-height: calc(100vh - 80px);
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  width: 230px;
+  background-color: var(--primary-maroon);
+  color: var(--white);
+  padding: 25px 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 18px;
+}
+
+.sidebar ul li a {
+  color: var(--white);
+  text-decoration: none;
+}
+
+/* ================= MAIN CONTENT ================= */
+.dashboard-main {
+  flex-grow: 1;
+  padding: 30px 40px;
+}
+
+/* ================= TABLE ================= */
+.journal-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--white);
+}
+
+.journal-table th {
+  background-color: var(--primary-maroon);
+  color: var(--white);
+  padding: 12px;
+}
+
+.journal-table td {
+  padding: 12px;
+}
+
+/* ================= STATUS ================= */
+.status.draft { background: var(--secondary-red); }
+.status.sent { background: var(--secondary-teal); }
+.status.pending { background: #DBA500; }
+.status.posted { background: var(--primary-green); }
+
+/* ================= REVIEWER ================= */
+.journal-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.journal-card {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 12px;
+}
